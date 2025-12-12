@@ -1,0 +1,16 @@
+table{
+    background-color:aliceblue;
+    border: solid black 3px;
+    border-collapse:collapse;
+    border-spacing: 15;
+}
+
+ th{
+    border:1px solid black;
+    
+}
+
+.ciudad{
+    font-weight: bold;
+}
+
